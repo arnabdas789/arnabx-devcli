@@ -1,21 +1,25 @@
-# ⚡ ArnabX DevCLI (`arnabx-devcli`)
+<div align="center">
 
-![Release](https://img.shields.io/badge/release-v1.0.0-38bdf8?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-10b981?style=flat-square) ![CI](https://img.shields.io/badge/CI-passing-22c55e?style=flat-square)
+# ⚡ Arnabx Devcli
+### Zero-dependency installable Python CLI developer toolkit with automated multi-OS CI tests
 
-A zero-dependency, installable **Python Command-Line Developer Toolkit** built for terminal workflows, Termux, Linux, and macOS.
+<p>
+  <a href="https://arnabdas789.github.io/arnabx-devcli/"><img src="https://img.shields.io/badge/Live_Demo-Launch-00C853?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://arnabdas789.github.io/arnabdas789/"><img src="https://img.shields.io/badge/ArnabX_App_Store-Explore-8B5CF6?style=for-the-badge" /></a>
+  <img src="https://img.shields.io/badge/Tech-Python-0ea5e9?style=for-the-badge" />
+</p>
 
-⭐ **If you find this CLI tool useful, please give it a Star!** ⭐
+</div>
 
-### 📦 Install From Source (Termux / Linux / macOS)
-```bash
-pip install git+https://github.com/arnabdas789/arnabx-devcli.git
-```
+---
 
-### 🚀 Usage
-```bash
-arnabx json '{"status":"ok","items":[1,2,3]}'
-arnabx b64 encode "Hello ArnabX"
-arnabx pass 24
-arnabx sys
+### 🚀 Quick Links
+- **Live Web App:** [https://arnabdas789.github.io/arnabx-devcli/](https://arnabdas789.github.io/arnabx-devcli/)
+- **Source Code:** [https://github.com/arnabdas789/arnabx-devcli](https://github.com/arnabdas789/arnabx-devcli)
+- **Ecosystem Hub:** [31-Pillar ArnabX Ecosystem](https://github.com/arnabdas789)
 
-```
+---
+
+<div align="center">
+  Built with ⚡ by <a href="https://github.com/arnabdas789">Arnab Das</a>
+</div>
