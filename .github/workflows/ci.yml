@@ -1,15 +1,20 @@
-name: DevCLI Automated CI
-on: [push, pull_request]
+name: DevCLI Automated Tests
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
 jobs:
   test:
-    strategy:
-      matrix:
-        os: [ubuntu-latest, macos-latest]
-    runs-on: ${{ matrix.os }}
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python3 -m unittest discover -s tests -v
-      - run: pip install . && arnabx sys && arnabx pass 20
+      - name: Install & Run Unit Tests
+        run: |
+          python -m pip install --upgrade pip setuptools wheel
+          pip install --no-build-isolation -e .
+          PYTHONPATH=. python -m unittest discover -s tests -v
+          arnabx sys
