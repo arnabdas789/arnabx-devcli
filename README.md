@@ -1,5 +1,7 @@
 # ⚡ ArnabX DevCLI (`arnabx-devcli`)
 
+![Release](https://shields.io) ![License](https://shields.io) ![CI](https://shields.io)
+
 A zero-dependency, installable **Python Command-Line Developer Toolkit** built for terminal workflows, Termux, Linux, and macOS.
 
 ⭐ **If you find this CLI tool useful, please give it a Star!** ⭐
